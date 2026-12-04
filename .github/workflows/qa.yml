@@ -1,0 +1,30 @@
+name: Quality assurance
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run qa
+      - name: Save QA screenshots
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: titovsky-browser-qa
+          path: |
+            artifacts/screenshots
+            playwright-report
+          if-no-files-found: warn

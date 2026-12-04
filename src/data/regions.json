@@ -1,0 +1,71 @@
+[
+  {
+    "id": "belaya-kalitva",
+    "status": "active",
+    "name": "Белая Калитва",
+    "locative": "Белой Калитве",
+    "cover": "autumn-garden",
+    "office": {
+      "name": "Домиан Белая Калитва",
+      "address": "ул. Калинина, 2",
+      "directoryId": 51,
+      "contacts": {}
+    }
+  },
+  {
+    "id": "donetsk",
+    "status": "active",
+    "name": "Донецк",
+    "locative": "Донецке",
+    "cover": "gable-house",
+    "office": {
+      "name": "Домиан Донецк",
+      "address": "ул. Ленина, 9",
+      "directoryId": 79,
+      "contacts": {}
+    }
+  },
+  {
+    "id": "kamensk-shakhtinsky",
+    "status": "active",
+    "name": "Каменск-Шахтинский",
+    "locative": "Каменске-Шахтинском",
+    "cover": "green-courtyard",
+    "office": {
+      "name": "Домиан Каменск-Шахтинский",
+      "address": "ул. Ворошилова, 13",
+      "directoryId": 52,
+      "contacts": {}
+    }
+  },
+  {
+    "id": "millerovo",
+    "status": "active",
+    "name": "Миллерово",
+    "locative": "Миллерово",
+    "cover": "garden-drive",
+    "office": {
+      "name": "Домиан Миллерово",
+      "address": "ул. Российская, 59",
+      "directoryId": 53,
+      "contacts": {}
+    }
+  },
+  {
+    "id": "shakhty",
+    "status": "active",
+    "name": "Шахты",
+    "locative": "Шахтах",
+    "cover": "white-block",
+    "office": {
+      "name": "Шахты Результат+",
+      "address": "ул. Шевченко, 125А",
+      "directoryId": 54,
+      "contacts": {}
+    }
+  },
+  {
+    "id": "region-06",
+    "status": "planned"
+  }
+]

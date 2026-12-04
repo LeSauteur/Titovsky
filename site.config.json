@@ -1,0 +1,15 @@
+{
+  "brand": "Домиан",
+  "productionUrl": "https://lesauteur.github.io/Titovsky/",
+  "indexable": false,
+  "analytics": {
+    "metrikaId": null,
+    "ga4Id": null
+  },
+  "media": {
+    "hero": "waterfront",
+    "services": "gallery-interior",
+    "owners": "private-yard"
+  },
+  "directoryUrl": "https://lesauteur.github.io/Instrukciya/#offices"
+}

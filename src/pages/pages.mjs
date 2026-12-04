@@ -9,11 +9,6 @@ const services = [
   { title: 'Сопровождение сделки', copy: 'Уточните, какие документы понадобятся, как организовать расчёты и когда передаются ключи.' }
 ];
 
-function cityCount(number) {
-  const format = { one: 'город', few: 'города', many: 'городов', other: 'города' };
-  return `${number} ${format[new Intl.PluralRules('ru').select(number)]}`;
-}
-
 function previewCards(model, region) {
   return model.categories.flatMap((category, index) => model.cards(category, region).slice(0, index < 4 ? 2 : 1));
 }
@@ -24,7 +19,7 @@ function serviceCards() {
 
 function categorySection(model, region) {
   return `<section class="frame section" id="categories">
-    ${sectionHeading('Каталог', 'Что вы ищете?', 'Выберите категорию, чтобы открыть подборку и посмотреть примеры.')}
+    ${sectionHeading('Категории недвижимости')}
     ${categoryGrid(model, region)}
   </section>`;
 }
@@ -32,10 +27,10 @@ function categorySection(model, region) {
 function previewSection(model, region) {
   const cards = previewCards(model, region);
   const description = cards.every(({ kind }) => kind === 'demo')
-    ? 'Фотографии помогают представить разные форматы недвижимости. Это демонстрационные примеры.'
+    ? 'Демонстрационные примеры жилой и коммерческой недвижимости.'
     : 'В подборке могут быть объявления и демонстрационные примеры. У примеров есть отдельная пометка.';
   return `<section class="showcase-section" id="showcase"><div class="frame section">
-    ${sectionHeading('Подборка', 'Недвижимость в деталях', description)}
+    ${sectionHeading('Витрина недвижимости', description)}
     ${showcase(model, cards, { filter: true })}
     ${link(model, region ? '#categories' : model.routes.catalog, 'Смотреть все категории', 'button button-outline')}
   </div></section>`;
@@ -46,7 +41,7 @@ function serviceSection(model, region) {
     ? link(model, `${model.routes.city(region)}#office`, 'Адрес местного офиса')
     : link(model, model.routes.services, 'Подробнее об услугах');
   return `<section class="frame section services-section" id="services">
-    ${sectionHeading('Услуги', 'На каждом этапе сделки')}
+    ${sectionHeading('Услуги агентства')}
     ${serviceCards()}
     ${mainAction}
   </section>`;
@@ -55,7 +50,7 @@ function serviceSection(model, region) {
 function ownerSection(model, region) {
   return `<section class="frame section owner-section" id="owners">
     <div class="owner-copy"><p class="eyebrow">Собственникам</p>
-      <h2>Планируете продать недвижимость?</h2>
+      <h2>Продажа недвижимости</h2>
       <p>Возьмите в офис сведения об объекте, фотографии и документы, если они у вас под рукой. На встрече можно обсудить оценку, показы и подготовку к продаже.</p>
       ${link(model, region ? `${model.routes.city(region)}#office` : model.routes.contacts, 'Выбрать офис', 'button button-light')}
     </div>
@@ -65,16 +60,16 @@ function ownerSection(model, region) {
 
 function officesSection(model) {
   return `<section class="frame section" id="offices">
-    ${sectionHeading('Контакты', 'Наши офисы', 'Выберите город и откройте маршрут до офиса.')}
+    ${sectionHeading('Адреса офисов')}
     <div class="office-grid">${model.regions.map((region) => officeCard(model, region, { cityLink: true })).join('')}</div>
   </section>`;
 }
 
-function pageHero(model, { trail, label, title, copy, image, action = '' }) {
+function pageHero(model, { trail, title, copy, image, action = '' }) {
   return `<section class="frame subhero">
     ${crumbs(model, trail)}
     <div class="subhero-grid${image ? '' : ' subhero-text-only'}">
-      <div class="subhero-copy"><p class="eyebrow">${esc(label)}</p><h1>${esc(title)}</h1><p class="lede">${esc(copy)}</p>${action}</div>
+      <div class="subhero-copy"><h1>${esc(title)}</h1><p class="lede">${esc(copy)}</p>${action}</div>
       ${image ? `<figure class="subhero-photo">${photo(model, image, { priority: true, sizes: '(max-width: 760px) 92vw, 48vw' })}<figcaption>Иллюстрация</figcaption></figure>` : ''}
     </div>
   </section>`;
@@ -86,21 +81,26 @@ function home(model) {
   return {
     route: routes.home, title: 'Домиан — агентство недвижимости на юге', image,
     description: 'Агентство недвижимости Домиан. Выберите город, познакомьтесь с категориями недвижимости и найдите адрес ближайшего офиса.',
-    body: `<section class="frame hero"><div class="hero-copy">
-      <p class="eyebrow">Агентство недвижимости</p>
-      <h1>Найдите своё<br class="wide-break"> место <em>на юге</em></h1>
-      <p class="lede">Квартиры, дома и участки. Помогаем с покупкой, продажей и арендой недвижимости.</p>
-      <div class="hero-actions">${link(model, '#cities', 'Выбрать город', 'button button-primary')}${link(model, routes.catalog, 'Смотреть категории', 'text-link')}</div>
-    </div>
-    <figure class="hero-image">
-      ${photo(model, image, { sizes: '(max-width: 760px) 100vw, (max-width: 1460px) 55vw, 760px', priority: true })}
-      <figcaption>Архитектурная иллюстрация</figcaption>
-    </figure></section>
-    <section class="network" id="cities"><div class="frame">
-      <div class="network-header"><div><p class="eyebrow">География Домиан</p><h2>${cityCount(regions.length)} на выбор</h2></div>
-        ${link(model, routes.cities, 'Все города сети')}</div>
-      ${regionLinks(model)}
-    </div></section>
+    body: `<section class="frame hero">
+      <div class="hero-masthead">
+        <h1>Недвижимость <span>Ростовской области</span></h1>
+        <div class="hero-brief">
+          <p>Покупка, продажа, аренда и сопровождение сделок с недвижимостью.</p>
+          <div class="hero-actions">${link(model, routes.catalog, 'Открыть каталог', 'button button-primary')}${link(model, '#cities', 'Выбрать офис')}</div>
+        </div>
+      </div>
+      <div class="hero-spread">
+        <figure class="hero-image">
+          ${photo(model, image, { sizes: '(max-width: 760px) 100vw, (max-width: 1500px) 63vw, 940px', priority: true })}
+          <figcaption>Жилая архитектура · иллюстрация</figcaption>
+        </figure>
+        <section class="office-index" id="cities">
+          <h2>Офисы сети</h2>
+          <ul class="region-links">${regions.map((region) => `<li><a href="${model.href(routes.city(region))}" aria-label="${esc(region.name)}"><span><strong>${esc(region.name)}</strong><small>${esc(region.office.address)}</small></span></a></li>`).join('')}</ul>
+          ${link(model, routes.contacts, 'Все адреса и карты')}
+        </section>
+      </div>
+    </section>
     ${categorySection(model)}
     ${previewSection(model)}
     ${serviceSection(model)}
@@ -115,7 +115,7 @@ function cityIndex(model) {
   return {
     route: routes.cities, section: 'cities', title: 'Города сети Домиан — офисы и витрины',
     description: 'Города, в которых работает Домиан. Откройте местную витрину недвижимости, услуги и адрес офиса.',
-    body: `${pageHero(model, { trail: [[null, 'Города']], label: 'География Домиан', title: 'Города сети',
+    body: `${pageHero(model, { trail: [[null, 'Города']], title: 'Города сети',
       copy: 'Выберите город и перейдите к местной витрине недвижимости и адресу офиса.' })}
       <section class="frame section section-compact">
       <h2 class="sr-only">Города и адреса</h2>
@@ -132,7 +132,7 @@ function city(model, region) {
     route: routes.city(region), section: 'cities', title: `Недвижимость в ${region.locative} — Домиан`, image: region.cover,
     description: `Офис Домиан в ${region.locative}: ${region.office.address}. Категории недвижимости, местная витрина и услуги.`,
     body: `${pageHero(model, { trail: [[routes.cities, 'Города'], [null, region.name]],
-      label: 'Города Домиан', title: region.name, image: region.cover,
+      title: region.name, image: region.cover,
       copy: `Недвижимость и услуги агентства Домиан в ${region.locative}.`,
       action: `<div class="hero-actions">${link(model, '#categories', 'Смотреть категории', 'button button-primary')}${link(model, '#office', 'Адрес офиса')}</div>` })}
     ${categorySection(model, region)}
@@ -141,7 +141,7 @@ function city(model, region) {
     ${teamSection(model, region)}
     ${ownerSection(model, region)}
     <section class="frame section" id="office">
-      ${sectionHeading('Контакты', `Офис в ${region.locative}`)}
+      ${sectionHeading(`Офис в ${region.locative}`)}
       ${officeCard(model, region)}
     </section>
     <section class="network"><div class="frame">
@@ -155,7 +155,7 @@ function catalog(model) {
   return {
     route: routes.catalog, section: 'catalog', title: 'Категории недвижимости — Домиан',
     description: 'Восемь категорий недвижимости: квартиры, дома, участки, новостройки, коммерция, аренда, комнаты, гаражи и парковки.',
-    body: `${pageHero(model, { trail: [[null, 'Недвижимость']], label: 'Витрина Домиан', title: 'Недвижимость',
+    body: `${pageHero(model, { trail: [[null, 'Недвижимость']], title: 'Недвижимость',
       copy: 'Откройте одну из восьми категорий и посмотрите, как могут выглядеть разные форматы недвижимости.' })}
       <section class="frame section section-compact"><h2 class="sr-only">Категории каталога</h2>${categoryGrid(model)}</section>
       <section class="network"><div class="frame"><h2>Витрины по городам</h2>${regionLinks(model)}</div></section>`
@@ -174,7 +174,7 @@ function categoryPage(model, category, region) {
   return {
     route, section: region ? 'cities' : 'catalog', title: `${title} — витрина Домиан`, image: category.cover,
     description: `${title}. ${category.description} Подборка и адреса офисов Домиан.`,
-    body: `${pageHero(model, { trail, label: region ? region.name : 'Витрина Домиан', title,
+    body: `${pageHero(model, { trail, title,
       copy: category.description, image: category.cover,
       action: link(model, '#selection', 'Смотреть подборку', 'button button-primary') })}
     <section class="frame section category-selector" aria-label="Выбор города">
@@ -182,12 +182,12 @@ function categoryPage(model, category, region) {
       ${options.map(([label, path]) => `<a href="${model.href(path)}"${path === route ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('')}</nav>
     </section>
     <section id="selection" class="frame section section-compact">
-      ${sectionHeading('Витрина', cards[0].kind === 'demo' ? 'Демонстрационная подборка' : 'Объекты',
+      ${sectionHeading(cards[0].kind === 'demo' ? 'Демонстрационная подборка' : 'Объекты',
         cards[0].kind === 'demo' ? 'Фотографии показывают разные форматы. У примеров нет условий покупки, аренды или адресов.' : '')}
       ${showcase(model, cards, { id: 'selection-items' })}
     </section>
     <section class="frame section related-categories">
-      ${sectionHeading('Каталог', 'Другие категории')}
+      ${sectionHeading('Другие категории')}
       <nav class="chips" aria-label="Другие категории">
         ${model.categories.filter((cat) => cat !== category).map((cat) => link(model, routes.category(cat, region), cat.name, '')).join('')}
       </nav>
@@ -201,11 +201,11 @@ function servicesPage(model) {
   return {
     route: routes.services, section: 'services', title: 'Услуги агентства недвижимости — Домиан', image: site.media.services,
     description: 'Покупка, продажа, аренда и сопровождение сделок с недвижимостью. Узнайте, с чем можно обратиться в офис Домиан.',
-    body: `${pageHero(model, { trail: [[null, 'Услуги']], label: 'Агентство недвижимости', title: 'Услуги Домиан',
+    body: `${pageHero(model, { trail: [[null, 'Услуги']], title: 'Услуги Домиан',
       copy: 'Покупка, продажа, аренда и сопровождение сделки.', image: site.media.services,
       action: link(model, routes.contacts, 'Выбрать офис', 'button button-primary') })}
       <section class="frame section">
-        ${sectionHeading('Консультация', 'Что обсудить в офисе')}
+        ${sectionHeading('Вопросы для консультации')}
         ${serviceCards()}
       </section>
       ${ownerSection(model)}`
@@ -217,7 +217,7 @@ function contacts(model) {
   return {
     route: routes.contacts, section: 'contacts', title: 'Адреса офисов и контакты — Домиан',
     description: `Адреса офисов Домиан. ${model.regions.map(({ name }) => name).join(' · ')}. Маршруты на карте и ссылки на витрины.`,
-    body: `${pageHero(model, { trail: [[null, 'Контакты']], label: 'Офисы сети', title: 'Найти офис',
+    body: `${pageHero(model, { trail: [[null, 'Контакты']], title: 'Найти офис',
       copy: 'Выберите свой город и посмотрите адрес и маршрут до офиса Домиан.' })}
       ${officesSection(model)}`
   };

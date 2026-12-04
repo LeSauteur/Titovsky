@@ -25,7 +25,11 @@ function captureFailures(page) {
 }
 
 async function assertLayout(page) {
-  await page.evaluate(() => document.fonts.ready);
+  await page.waitForLoadState('load');
+  await page.evaluate(async () => {
+    await document.fonts.ready;
+    await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  });
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize().width + 1);
 }
 
@@ -54,7 +58,7 @@ async function screenshot(page, info, name) {
 test('главная, фильтр, навигация и равноправные города', async ({ page }, info) => {
   const errors = captureFailures(page);
   await open(page);
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Найдите своё.*место на юге/);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Недвижимость Ростовской области');
   const nav = page.getByRole('navigation', { name: 'Главное меню' });
   const button = page.getByRole('button', { name: 'Меню' });
   if (page.viewportSize().width <= 820) {
@@ -66,11 +70,29 @@ test('главная, фильтр, навигация и равноправны
     await expect(nav).toBeHidden();
     await expect(button).toBeFocused();
     await button.blur();
+    await button.click();
+    await nav.getByRole('link', { name: 'Контакты' }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Найти офис');
+    await page.goBack();
+    await expect(page.locator('#cities')).toBeAttached();
   } else {
     await expect(nav).toBeVisible();
     await expect(button).toBeHidden();
   }
-  await expect(page.locator('#cities .region-links a')).toHaveCount(model.regions.length);
+  const cities = page.locator('#cities .region-links a');
+  await expect(cities).toHaveCount(model.regions.length);
+  await page.evaluate(() => document.fonts.ready);
+  const cityGeometry = await cities.evaluateAll((links) => links.map((link) => {
+    const { left, right, top } = link.getBoundingClientRect();
+    const label = link.lastElementChild.getBoundingClientRect();
+    return { left, right, top, bottom: link.getBoundingClientRect().bottom, paddingAfterLabel: right - label.right };
+  }));
+  for (const [index, city] of cityGeometry.entries()) {
+    expect(city.bottom - city.top).toBeGreaterThanOrEqual(44);
+    expect(city.paddingAfterLabel).toBeCloseTo(12, 0);
+    const previous = cityGeometry[index - 1];
+    if (previous) expect(city.top - previous.bottom).toBeCloseTo(10, 0);
+  }
   await expect(page.locator('#categories .category-tile')).toHaveCount(8);
   const filter = page.getByLabel('Показать', { exact: true });
   const previews = model.categories.reduce((total, category, index) => total + Math.min(model.cards(category).length, index < 4 ? 2 : 1), 0);

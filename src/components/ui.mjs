@@ -17,15 +17,15 @@ export function link(model, route, label, style = 'text-link') {
 }
 
 export function brand(model) {
-  return `<a class="brand" href="${model.href('')}" aria-label="Домиан · главная"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>ДОМИАН</span></a>`;
+  return `<a class="brand" href="${model.href('')}" aria-label="Домиан · главная"><img class="brand-image" src="${model.href('assets/brand/domian-d.svg')}" width="34" height="36" alt=""><span>Домиан</span></a>`;
 }
 
 export function pin() {
   return '<span class="pin" aria-hidden="true"></span>';
 }
 
-export function sectionHeading(label, title, copy = '') {
-  return `<div class="section-heading"><div><p class="eyebrow">${esc(label)}</p><h2>${esc(title)}</h2></div>${copy ? `<p class="section-intro">${esc(copy)}</p>` : ''}</div>`;
+export function sectionHeading(title, copy = '') {
+  return `<div class="section-heading"><h2>${esc(title)}</h2>${copy ? `<p class="section-intro">${esc(copy)}</p>` : ''}</div>`;
 }
 
 export function crumbs(model, links) {
@@ -95,7 +95,7 @@ export function teamSection(model, region) {
   const people = region.team ?? [];
   if (!people.length) return '';
   return `<section class="frame section">
-    ${sectionHeading(region.name, 'Команда офиса')}
+    ${sectionHeading(`Команда · ${region.name}`)}
     <div class="property-grid">${people.map((person) => `<article class="person">
       ${person.image ? photo(model, person.image) : ''}<h3>${esc(person.name)}</h3><p>${esc(person.role)}</p>
     </article>`).join('')}</div></section>`;

@@ -23,6 +23,9 @@ export default defineConfig({
     { name: 'desktop', use: { viewport: { width: 1440, height: 1000 } } },
     { name: 'laptop', use: { viewport: { width: 1280, height: 800 } } },
     { name: 'tablet', use: { viewport: { width: 768, height: 1024 }, hasTouch: true } },
-    { name: 'mobile', use: { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } }
+    ...[[320, 640], [360, 780], [390, 844], [430, 932]].map(([width, height]) => ({
+      name: width === 390 ? 'mobile' : `mobile-${width}`,
+      use: { viewport: { width, height }, hasTouch: true, isMobile: true }
+    }))
   ]
 });

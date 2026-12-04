@@ -1,0 +1,1502 @@
+{
+  "green-courtyard": {
+    "category": "newbuilds",
+    "alt": "Озеленённый двор перед жилым комплексом",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/green-courtyard-360.webp",
+        "width": 360,
+        "height": 202
+      },
+      {
+        "src": "assets/images/newbuilds/green-courtyard-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/newbuilds/green-courtyard-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/newbuilds/green-courtyard-1440.webp",
+        "width": 1440,
+        "height": 810
+      },
+      {
+        "src": "assets/images/newbuilds/green-courtyard-1800.webp",
+        "width": 1800,
+        "height": 1012
+      }
+    ],
+    "original": "assets/originals/newbuilds/green-courtyard.webp",
+    "sha256": "ad95676070c6c054b825e708f30d851d51dd17e47cd9e3f5d52bf65b1e59b7b8"
+  },
+  "open-plot": {
+    "category": "lands",
+    "alt": "Свободный участок среди частных домов",
+    "sources": [
+      {
+        "src": "assets/images/lands/open-plot-360.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "assets/images/lands/open-plot-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "assets/images/lands/open-plot-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "assets/images/lands/open-plot-1440.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "original": "assets/originals/lands/open-plot.jpg",
+    "sha256": "2a5847dc8466b3c0783a93a928161895b6508f2f8e9c2fa1dcc601a0e3832157"
+  },
+  "attic-bedroom": {
+    "category": "rooms",
+    "alt": "Спальня в мансарде с круглым окном",
+    "sources": [
+      {
+        "src": "assets/images/rooms/attic-bedroom-360.webp",
+        "width": 360,
+        "height": 202
+      },
+      {
+        "src": "assets/images/rooms/attic-bedroom-640.webp",
+        "width": 640,
+        "height": 359
+      },
+      {
+        "src": "assets/images/rooms/attic-bedroom-960.webp",
+        "width": 960,
+        "height": 539
+      },
+      {
+        "src": "assets/images/rooms/attic-bedroom-1200.webp",
+        "width": 1200,
+        "height": 674
+      }
+    ],
+    "original": "assets/originals/rooms/attic-bedroom.jpg",
+    "sha256": "f360306c3339734aab5073af3a16422ff7b01605350f4a2b12106a394f0ff17f"
+  },
+  "porch-at-dusk": {
+    "category": "houses",
+    "alt": "Двухэтажный дом с освещённым крыльцом",
+    "sources": [
+      {
+        "src": "assets/images/houses/porch-at-dusk-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/porch-at-dusk-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/porch-at-dusk-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/houses/porch-at-dusk-1200.webp",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "original": "assets/originals/houses/porch-at-dusk.jpg",
+    "sha256": "eb73898e4e761e32866d5ffeb5022eaf660b4e1fdb9ebb44d32c1741d608728b"
+  },
+  "neighborhood-aerial": {
+    "category": "lands",
+    "alt": "Частные дома и свободные земли с высоты",
+    "sources": [
+      {
+        "src": "assets/images/lands/neighborhood-aerial-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/lands/neighborhood-aerial-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/lands/neighborhood-aerial-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/lands/neighborhood-aerial-1200.webp",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "original": "assets/originals/lands/neighborhood-aerial.jpg",
+    "sha256": "f9d20acb7b330799a64e2f363d634b9cb3478637eaf2d9de51d38f6a55ede033"
+  },
+  "duplex-living": {
+    "category": "apartments",
+    "alt": "Светлая гостиная с открытой лестницей",
+    "sources": [
+      {
+        "src": "assets/images/apartments/duplex-living-360.webp",
+        "width": 360,
+        "height": 232
+      },
+      {
+        "src": "assets/images/apartments/duplex-living-640.webp",
+        "width": 640,
+        "height": 412
+      },
+      {
+        "src": "assets/images/apartments/duplex-living-960.webp",
+        "width": 960,
+        "height": 618
+      },
+      {
+        "src": "assets/images/apartments/duplex-living-1200.webp",
+        "width": 1200,
+        "height": 772
+      }
+    ],
+    "original": "assets/originals/apartments/duplex-living.jpg",
+    "sha256": "f953779caf1457da0a3b89e517e3530a8cc8dc152f9dfc242bf974c3a2a825d2"
+  },
+  "glass-villa": {
+    "category": "houses",
+    "alt": "Дом с большими угловыми окнами",
+    "sources": [
+      {
+        "src": "assets/images/houses/glass-villa-360.webp",
+        "width": 360,
+        "height": 232
+      },
+      {
+        "src": "assets/images/houses/glass-villa-640.webp",
+        "width": 640,
+        "height": 412
+      },
+      {
+        "src": "assets/images/houses/glass-villa-960.webp",
+        "width": 960,
+        "height": 619
+      },
+      {
+        "src": "assets/images/houses/glass-villa-1440.webp",
+        "width": 1440,
+        "height": 928
+      },
+      {
+        "src": "assets/images/houses/glass-villa-1800.webp",
+        "width": 1800,
+        "height": 1160
+      }
+    ],
+    "original": "assets/originals/houses/glass-villa.jpg",
+    "sha256": "3b32518a12d2a43db269d53a4580815bdb68d58d8e5976ec3dc28d9cb258ae0b"
+  },
+  "single-storey": {
+    "category": "houses",
+    "alt": "Одноэтажный дом с садом и тёплым светом в окнах",
+    "sources": [
+      {
+        "src": "assets/images/houses/single-storey-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/single-storey-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/single-storey-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/houses/single-storey-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "src": "assets/images/houses/single-storey-1800.webp",
+        "width": 1800,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/houses/single-storey.jpg",
+    "sha256": "fcce9a0e6d6a1beef906549ef69a3482af09c4347853421c78412a8f2b12034b"
+  },
+  "white-villa": {
+    "category": "houses",
+    "alt": "Белый дом с геометричным фасадом",
+    "sources": [
+      {
+        "src": "assets/images/houses/white-villa-360.webp",
+        "width": 360,
+        "height": 360
+      },
+      {
+        "src": "assets/images/houses/white-villa-640.webp",
+        "width": 640,
+        "height": 640
+      },
+      {
+        "src": "assets/images/houses/white-villa-960.webp",
+        "width": 960,
+        "height": 960
+      },
+      {
+        "src": "assets/images/houses/white-villa-1200.webp",
+        "width": 1200,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/houses/white-villa.jpg",
+    "sha256": "ac056691f5ae2206d441ec41a7be08a0cc21999156fe3f0b35f05aed759cf914"
+  },
+  "gable-house": {
+    "category": "houses",
+    "alt": "Дом с двускатной крышей и гаражом",
+    "sources": [
+      {
+        "src": "assets/images/houses/gable-house-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/gable-house-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/gable-house-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/houses/gable-house-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "src": "assets/images/houses/gable-house-1800.webp",
+        "width": 1800,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/houses/gable-house.jpg",
+    "sha256": "7645bb0f14315b8d4d913796d6cac6254f20f794b52fc73adc02a8414d12f8c2"
+  },
+  "waterside-homes": {
+    "category": "houses",
+    "alt": "Частные дома у воды",
+    "sources": [
+      {
+        "src": "assets/images/houses/waterside-homes-360.webp",
+        "width": 360,
+        "height": 215
+      },
+      {
+        "src": "assets/images/houses/waterside-homes-640.webp",
+        "width": 640,
+        "height": 382
+      },
+      {
+        "src": "assets/images/houses/waterside-homes-960.webp",
+        "width": 960,
+        "height": 573
+      },
+      {
+        "src": "assets/images/houses/waterside-homes-1200.webp",
+        "width": 1200,
+        "height": 716
+      }
+    ],
+    "original": "assets/originals/houses/waterside-homes.jpg",
+    "sha256": "bc9149593755e508956e0ad4457993db3c39f557bff0fab6376a92369cc52d8c"
+  },
+  "panoramic-living": {
+    "category": "apartments",
+    "alt": "Гостиная с панорамными окнами",
+    "sources": [
+      {
+        "src": "assets/images/apartments/panoramic-living-360.webp",
+        "width": 360,
+        "height": 218
+      },
+      {
+        "src": "assets/images/apartments/panoramic-living-640.webp",
+        "width": 640,
+        "height": 388
+      },
+      {
+        "src": "assets/images/apartments/panoramic-living-960.webp",
+        "width": 960,
+        "height": 582
+      },
+      {
+        "src": "assets/images/apartments/panoramic-living-1200.webp",
+        "width": 1200,
+        "height": 728
+      }
+    ],
+    "original": "assets/originals/apartments/panoramic-living.jpg",
+    "sha256": "7353b496881f0a4daa3df78a8bb12a09eca8ed0101e7707c2744d3c7dd89f25a"
+  },
+  "soft-living": {
+    "category": "rentals",
+    "alt": "Гостиная с серым диваном и журнальным столиком",
+    "sources": [
+      {
+        "src": "assets/images/rentals/soft-living-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/rentals/soft-living-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/rentals/soft-living-960.webp",
+        "width": 960,
+        "height": 641
+      },
+      {
+        "src": "assets/images/rentals/soft-living-1200.webp",
+        "width": 1200,
+        "height": 801
+      }
+    ],
+    "original": "assets/originals/rentals/soft-living.jpg",
+    "sha256": "ee6d4eda7b31a0da35fff4ec163075134b5361978d6100ac43baa1739bcfc3e9"
+  },
+  "open-plan": {
+    "category": "apartments",
+    "alt": "Гостиная открытой планировки",
+    "sources": [
+      {
+        "src": "assets/images/apartments/open-plan-360.webp",
+        "width": 360,
+        "height": 237
+      },
+      {
+        "src": "assets/images/apartments/open-plan-640.webp",
+        "width": 640,
+        "height": 421
+      },
+      {
+        "src": "assets/images/apartments/open-plan-960.webp",
+        "width": 960,
+        "height": 632
+      },
+      {
+        "src": "assets/images/apartments/open-plan-1200.webp",
+        "width": 1200,
+        "height": 790
+      }
+    ],
+    "original": "assets/originals/apartments/open-plan.jpg",
+    "sha256": "1b674986d20f1252b6cc5834c563ddb26f893cc88e85ceffade8ca9634ea7939"
+  },
+  "linear-kitchen": {
+    "category": "apartments",
+    "alt": "Линейная кухня с деревянными панелями",
+    "sources": [
+      {
+        "src": "assets/images/apartments/linear-kitchen-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/apartments/linear-kitchen-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/apartments/linear-kitchen-960.webp",
+        "width": 960,
+        "height": 641
+      },
+      {
+        "src": "assets/images/apartments/linear-kitchen-1200.webp",
+        "width": 1200,
+        "height": 801
+      }
+    ],
+    "original": "assets/originals/apartments/linear-kitchen.jpg",
+    "sha256": "444a8aafa7187ebbeae1284b10722587e0f6e01312de8017ab380a1a5908b357"
+  },
+  "autumn-garden": {
+    "category": "houses",
+    "alt": "Дом с деревянным фасадом в осеннем саду",
+    "sources": [
+      {
+        "src": "assets/images/houses/autumn-garden-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/autumn-garden-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/autumn-garden-960.webp",
+        "width": 960,
+        "height": 641
+      },
+      {
+        "src": "assets/images/houses/autumn-garden-1200.webp",
+        "width": 1200,
+        "height": 801
+      }
+    ],
+    "original": "assets/originals/houses/autumn-garden.jpg",
+    "sha256": "d3c58b7ed25fdb0aee2871b0fb808f0e67a1304b8592e54546314d2c1c3361a6"
+  },
+  "waterfront": {
+    "category": "hero",
+    "alt": "Современный дом у воды в вечернем свете",
+    "sources": [
+      {
+        "src": "assets/images/hero/waterfront-360.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "assets/images/hero/waterfront-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/hero/waterfront-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/hero/waterfront-1440.webp",
+        "width": 1440,
+        "height": 810
+      },
+      {
+        "src": "assets/images/hero/waterfront-1800.webp",
+        "width": 1800,
+        "height": 1013
+      }
+    ],
+    "original": "assets/originals/hero/waterfront.jpg",
+    "sha256": "823c79b2cbd836b2bef0fec969c72551fd2527714e4ce438fcd68e1533a3259f"
+  },
+  "loft-living": {
+    "category": "rentals",
+    "alt": "Гостиная с зелёным диваном и кирпичной стеной",
+    "sources": [
+      {
+        "src": "assets/images/rentals/loft-living-360.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "assets/images/rentals/loft-living-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/rentals/loft-living-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/rentals/loft-living-1440.webp",
+        "width": 1440,
+        "height": 810
+      },
+      {
+        "src": "assets/images/rentals/loft-living-1800.webp",
+        "width": 1800,
+        "height": 1013
+      }
+    ],
+    "original": "assets/originals/rentals/loft-living.jpg",
+    "sha256": "1bf778c09ae3650ac684c48a7d76d325ca2974bfe436f6e4eb62028aacf33cc6"
+  },
+  "wooden-porch": {
+    "category": "houses",
+    "alt": "Деревянное крыльцо частного дома",
+    "sources": [
+      {
+        "src": "assets/images/houses/wooden-porch-360.webp",
+        "width": 360,
+        "height": 480
+      },
+      {
+        "src": "assets/images/houses/wooden-porch-640.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "assets/images/houses/wooden-porch-960.webp",
+        "width": 960,
+        "height": 1279
+      },
+      {
+        "src": "assets/images/houses/wooden-porch-1440.webp",
+        "width": 1440,
+        "height": 1919
+      },
+      {
+        "src": "assets/images/houses/wooden-porch-1800.webp",
+        "width": 1800,
+        "height": 2399
+      }
+    ],
+    "original": "assets/originals/houses/wooden-porch.jpg",
+    "sha256": "ed7653030dea082aab864a7b508b4f3459e53338e9e8f03bb6258b055e4c3047"
+  },
+  "garden-drive": {
+    "category": "houses",
+    "alt": "Кирпичный дом с садом и подъездной дорожкой",
+    "sources": [
+      {
+        "src": "assets/images/houses/garden-drive-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/garden-drive-640.webp",
+        "width": 640,
+        "height": 426
+      },
+      {
+        "src": "assets/images/houses/garden-drive-960.webp",
+        "width": 960,
+        "height": 639
+      },
+      {
+        "src": "assets/images/houses/garden-drive-1200.webp",
+        "width": 1200,
+        "height": 799
+      }
+    ],
+    "original": "assets/originals/houses/garden-drive.jpg",
+    "sha256": "e160700a9ca60ad0be73bf313baf173e6cad3f47db669f8d118ea657c07305da"
+  },
+  "warm-lounge": {
+    "category": "rooms",
+    "alt": "Комната с деревянным потолком и мягкими креслами",
+    "sources": [
+      {
+        "src": "assets/images/rooms/warm-lounge-360.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "assets/images/rooms/warm-lounge-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/rooms/warm-lounge-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/rooms/warm-lounge-1440.webp",
+        "width": 1440,
+        "height": 810
+      },
+      {
+        "src": "assets/images/rooms/warm-lounge-1800.webp",
+        "width": 1800,
+        "height": 1013
+      }
+    ],
+    "original": "assets/originals/rooms/warm-lounge.jpg",
+    "sha256": "39259ff66fd4b25ff39cf8be93513a3ec007874310a73949ea805d3717919c72"
+  },
+  "lawn-house": {
+    "category": "houses",
+    "alt": "Загородный дом на широком газоне",
+    "sources": [
+      {
+        "src": "assets/images/houses/lawn-house-360.webp",
+        "width": 360,
+        "height": 239
+      },
+      {
+        "src": "assets/images/houses/lawn-house-640.webp",
+        "width": 640,
+        "height": 425
+      },
+      {
+        "src": "assets/images/houses/lawn-house-960.webp",
+        "width": 960,
+        "height": 638
+      },
+      {
+        "src": "assets/images/houses/lawn-house-1440.webp",
+        "width": 1440,
+        "height": 957
+      },
+      {
+        "src": "assets/images/houses/lawn-house-1800.webp",
+        "width": 1800,
+        "height": 1196
+      }
+    ],
+    "original": "assets/originals/houses/lawn-house.jpg",
+    "sha256": "972aa27bb2acf3b080216f61f3d61301229606131c5fa37fd33212704bf13344"
+  },
+  "gable-garden": {
+    "category": "houses",
+    "alt": "Светлый дом с треугольными фронтонами",
+    "sources": [
+      {
+        "src": "assets/images/houses/gable-garden-360.webp",
+        "width": 360,
+        "height": 239
+      },
+      {
+        "src": "assets/images/houses/gable-garden-640.webp",
+        "width": 640,
+        "height": 425
+      },
+      {
+        "src": "assets/images/houses/gable-garden-960.webp",
+        "width": 960,
+        "height": 638
+      },
+      {
+        "src": "assets/images/houses/gable-garden-1200.webp",
+        "width": 1200,
+        "height": 797
+      }
+    ],
+    "original": "assets/originals/houses/gable-garden.jpg",
+    "sha256": "ce0ab20ff496f21e0920aea3009fa98c5cd2933bf81989bae214458a4bd218d8"
+  },
+  "glass-facade": {
+    "category": "commercial",
+    "alt": "Многоэтажное здание с остеклённым фасадом",
+    "sources": [
+      {
+        "src": "assets/images/commercial/glass-facade-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/commercial/glass-facade-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/commercial/glass-facade-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/commercial/glass-facade-1200.webp",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "original": "assets/originals/commercial/glass-facade.jpg",
+    "sha256": "fb036e044f06aef4501d34090f0baa8b6e7163fc2fe91c21c307bef8b569f3b6"
+  },
+  "technical-space": {
+    "category": "commercial",
+    "alt": "Техническое помещение с рядами оборудования",
+    "sources": [
+      {
+        "src": "assets/images/commercial/technical-space-360.webp",
+        "width": 360,
+        "height": 126
+      },
+      {
+        "src": "assets/images/commercial/technical-space-640.webp",
+        "width": 640,
+        "height": 224
+      },
+      {
+        "src": "assets/images/commercial/technical-space-960.webp",
+        "width": 960,
+        "height": 336
+      },
+      {
+        "src": "assets/images/commercial/technical-space-1440.webp",
+        "width": 1440,
+        "height": 504
+      },
+      {
+        "src": "assets/images/commercial/technical-space-1800.webp",
+        "width": 1800,
+        "height": 630
+      }
+    ],
+    "original": "assets/originals/commercial/technical-space.jpg",
+    "sha256": "79f1fad2e0c2d91616094094d95148fd04cc16f1a4e1b73956d0b8f7683fe3b1"
+  },
+  "color-blocks": {
+    "category": "newbuilds",
+    "alt": "Многоэтажное жилое здание с цветными секциями",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/color-blocks-360.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "assets/images/newbuilds/color-blocks-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "assets/images/newbuilds/color-blocks-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "assets/images/newbuilds/color-blocks-1200.webp",
+        "width": 1200,
+        "height": 900
+      }
+    ],
+    "original": "assets/originals/newbuilds/color-blocks.jpg",
+    "sha256": "662dd85927cbd501ba1a53f60b0aeb25312d03dd3b50dd4c131ee7b11dc24f05"
+  },
+  "warm-kitchen": {
+    "category": "apartments",
+    "alt": "Кухня с деревянными шкафами и островом",
+    "sources": [
+      {
+        "src": "assets/images/apartments/warm-kitchen-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/apartments/warm-kitchen-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/apartments/warm-kitchen-960.webp",
+        "width": 960,
+        "height": 641
+      },
+      {
+        "src": "assets/images/apartments/warm-kitchen-1200.webp",
+        "width": 1200,
+        "height": 801
+      }
+    ],
+    "original": "assets/originals/apartments/warm-kitchen.jpg",
+    "sha256": "fd6c87d8af61a488f4ec615406b899ca34bbae3ac2a64b911d2f63de812b41a3"
+  },
+  "parking-aerial": {
+    "category": "parking",
+    "alt": "Открытая парковка с высоты",
+    "sources": [
+      {
+        "src": "assets/images/parking/parking-aerial-360.webp",
+        "width": 360,
+        "height": 202
+      },
+      {
+        "src": "assets/images/parking/parking-aerial-640.webp",
+        "width": 640,
+        "height": 359
+      },
+      {
+        "src": "assets/images/parking/parking-aerial-960.webp",
+        "width": 960,
+        "height": 539
+      },
+      {
+        "src": "assets/images/parking/parking-aerial-1440.webp",
+        "width": 1440,
+        "height": 809
+      },
+      {
+        "src": "assets/images/parking/parking-aerial-1800.webp",
+        "width": 1800,
+        "height": 1011
+      }
+    ],
+    "original": "assets/originals/parking/parking-aerial.jpg",
+    "sha256": "636c53adbaa3f021e39f5ae9c63a0d42c3307ca2d0842f3b4b00223b2d616d02"
+  },
+  "brick-bungalow": {
+    "category": "houses",
+    "alt": "Одноэтажный кирпичный дом",
+    "sources": [
+      {
+        "src": "assets/images/houses/brick-bungalow-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/brick-bungalow-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/brick-bungalow-960.webp",
+        "width": 960,
+        "height": 640
+      }
+    ],
+    "original": "assets/originals/houses/brick-bungalow.webp",
+    "sha256": "ef6b1cba7aa852fd80daeda4f1cc3a0a8ed9dc9e2bd85e9bbb86230e4ec213c5"
+  },
+  "evening-block": {
+    "category": "newbuilds",
+    "alt": "Жилой комплекс в вечернем свете",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/evening-block-360.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "assets/images/newbuilds/evening-block-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "assets/images/newbuilds/evening-block-960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "assets/images/newbuilds/evening-block-1440.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "original": "assets/originals/newbuilds/evening-block.jpg",
+    "sha256": "9159fd90544c342133f8b623e4cecf4c94540e27881c9687f4b20c26959b9a47"
+  },
+  "brick-complex": {
+    "category": "newbuilds",
+    "alt": "Жилые корпуса с тёмными крышами",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/brick-complex-360.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "src": "assets/images/newbuilds/brick-complex-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "assets/images/newbuilds/brick-complex-960.webp",
+        "width": 960,
+        "height": 719
+      },
+      {
+        "src": "assets/images/newbuilds/brick-complex-1280.webp",
+        "width": 1280,
+        "height": 959
+      }
+    ],
+    "original": "assets/originals/newbuilds/brick-complex.jpg",
+    "sha256": "5d605ef286f9d6801e7155f16524702c6a549e82634347a0c83259305fbfa215"
+  },
+  "autumn-complex": {
+    "category": "newbuilds",
+    "alt": "Жилой квартал среди осенних деревьев",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/autumn-complex-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/newbuilds/autumn-complex-640.webp",
+        "width": 640,
+        "height": 426
+      },
+      {
+        "src": "assets/images/newbuilds/autumn-complex-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/newbuilds/autumn-complex-1280.webp",
+        "width": 1280,
+        "height": 853
+      }
+    ],
+    "original": "assets/originals/newbuilds/autumn-complex.jpg",
+    "sha256": "a8716c4d4f1feeca215a68d03cb6e3e461dc504f11816eb727b25f23341c7488"
+  },
+  "open-court": {
+    "category": "newbuilds",
+    "alt": "Многоквартирные дома вокруг открытого двора",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/open-court-360.webp",
+        "width": 360,
+        "height": 238
+      },
+      {
+        "src": "assets/images/newbuilds/open-court-640.webp",
+        "width": 640,
+        "height": 424
+      },
+      {
+        "src": "assets/images/newbuilds/open-court-960.webp",
+        "width": 960,
+        "height": 636
+      },
+      {
+        "src": "assets/images/newbuilds/open-court-1200.webp",
+        "width": 1200,
+        "height": 795
+      }
+    ],
+    "original": "assets/originals/newbuilds/open-court.jpg",
+    "sha256": "9a0c113de991e779b5cdd0b98792633d0735cc36a01bb111a0cbf2b064b4a2d4"
+  },
+  "trees-and-glass": {
+    "category": "newbuilds",
+    "alt": "Современный жилой корпус среди деревьев",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/trees-and-glass-360.webp",
+        "width": 360,
+        "height": 202
+      },
+      {
+        "src": "assets/images/newbuilds/trees-and-glass-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/newbuilds/trees-and-glass-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/newbuilds/trees-and-glass-1440.webp",
+        "width": 1440,
+        "height": 810
+      }
+    ],
+    "original": "assets/originals/newbuilds/trees-and-glass.webp",
+    "sha256": "d3461bb0c232d19767baa05ade73d6e155fa0fb9c8801af85f1ecc4b086150cd"
+  },
+  "white-block": {
+    "category": "newbuilds",
+    "alt": "Светлый жилой корпус с открытым двором",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/white-block-360.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "src": "assets/images/newbuilds/white-block-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/newbuilds/white-block-960.webp",
+        "width": 960,
+        "height": 541
+      },
+      {
+        "src": "assets/images/newbuilds/white-block-1250.webp",
+        "width": 1250,
+        "height": 704
+      }
+    ],
+    "original": "assets/originals/newbuilds/white-block.jpg",
+    "sha256": "9fd2a20ead3377940a6d9730ba9a2c1ff63d54a585cb2cd51235de2322539e78"
+  },
+  "tower-group": {
+    "category": "newbuilds",
+    "alt": "Группа новых жилых башен",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/tower-group-360.webp",
+        "width": 360,
+        "height": 201
+      },
+      {
+        "src": "assets/images/newbuilds/tower-group-640.webp",
+        "width": 640,
+        "height": 358
+      },
+      {
+        "src": "assets/images/newbuilds/tower-group-960.webp",
+        "width": 960,
+        "height": 537
+      },
+      {
+        "src": "assets/images/newbuilds/tower-group-1278.webp",
+        "width": 1278,
+        "height": 715
+      }
+    ],
+    "original": "assets/originals/newbuilds/tower-group.png",
+    "sha256": "a965b7c7435f35405163f3c5f5a6b201ae5143627f7a68b27d267dbd5784c251"
+  },
+  "glazed-block": {
+    "category": "newbuilds",
+    "alt": "Современный жилой дом с остеклёнными лоджиями",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/glazed-block-360.webp",
+        "width": 360,
+        "height": 202
+      },
+      {
+        "src": "assets/images/newbuilds/glazed-block-640.webp",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "src": "assets/images/newbuilds/glazed-block-960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/newbuilds/glazed-block-1280.webp",
+        "width": 1280,
+        "height": 720
+      }
+    ],
+    "original": "assets/originals/newbuilds/glazed-block.jpg",
+    "sha256": "a450f85271bc401f7bcc9b28ca745118188073136b8835cf99dec637916629d8"
+  },
+  "facade-windows": {
+    "category": "apartments",
+    "alt": "Окна многоквартирного дома",
+    "sources": [
+      {
+        "src": "assets/images/apartments/facade-windows-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/apartments/facade-windows-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/apartments/facade-windows-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/apartments/facade-windows-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "src": "assets/images/apartments/facade-windows-1800.webp",
+        "width": 1800,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/apartments/facade-windows.jpg",
+    "sha256": "c91fb9197a8790ca31b010b9b98f05d72e836255a8a198b8ea756ecc3711263c"
+  },
+  "reading-corner": {
+    "category": "rooms",
+    "alt": "Кресло и торшер возле окна",
+    "sources": [
+      {
+        "src": "assets/images/rooms/reading-corner-360.webp",
+        "width": 360,
+        "height": 306
+      },
+      {
+        "src": "assets/images/rooms/reading-corner-640.webp",
+        "width": 640,
+        "height": 545
+      },
+      {
+        "src": "assets/images/rooms/reading-corner-960.webp",
+        "width": 960,
+        "height": 817
+      },
+      {
+        "src": "assets/images/rooms/reading-corner-1440.webp",
+        "width": 1440,
+        "height": 1226
+      },
+      {
+        "src": "assets/images/rooms/reading-corner-1800.webp",
+        "width": 1800,
+        "height": 1532
+      }
+    ],
+    "original": "assets/originals/rooms/reading-corner.jpg",
+    "sha256": "bd4bc8e4ffdaedcc698f0583b55564bb7db6c50701d6e231e4948c3e66a7fb71"
+  },
+  "stone-villa": {
+    "category": "houses",
+    "alt": "Современный дом с каменным фасадом",
+    "sources": [
+      {
+        "src": "assets/images/houses/stone-villa-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/stone-villa-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/stone-villa-960.webp",
+        "width": 960,
+        "height": 641
+      },
+      {
+        "src": "assets/images/houses/stone-villa-1440.webp",
+        "width": 1440,
+        "height": 961
+      },
+      {
+        "src": "assets/images/houses/stone-villa-1800.webp",
+        "width": 1800,
+        "height": 1201
+      }
+    ],
+    "original": "assets/originals/houses/stone-villa.jpg",
+    "sha256": "34bfd7a47d02b1a1a10f55b9be534a4361a7b5d0e135a21e965bb1e3464650c8"
+  },
+  "private-yard": {
+    "category": "houses",
+    "alt": "Зелёный двор частного дома",
+    "sources": [
+      {
+        "src": "assets/images/houses/private-yard-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/houses/private-yard-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/houses/private-yard-960.webp",
+        "width": 960,
+        "height": 641
+      },
+      {
+        "src": "assets/images/houses/private-yard-1440.webp",
+        "width": 1440,
+        "height": 961
+      },
+      {
+        "src": "assets/images/houses/private-yard-1800.webp",
+        "width": 1800,
+        "height": 1201
+      }
+    ],
+    "original": "assets/originals/houses/private-yard.jpg",
+    "sha256": "ac1fb960fc0996b531ae1e6f27ce9a741470d37c218fd526e9d66dd761ca1aaf"
+  },
+  "garden-residence": {
+    "category": "newbuilds",
+    "alt": "Жилой дом с озеленённой территорией",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/garden-residence-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/newbuilds/garden-residence-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/newbuilds/garden-residence-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/newbuilds/garden-residence-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "src": "assets/images/newbuilds/garden-residence-1800.webp",
+        "width": 1800,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/newbuilds/garden-residence.jpg",
+    "sha256": "9060dcd9bab60abd5898816ba3619546f9e5145be08721cbe8102abe96020bad"
+  },
+  "meeting-room": {
+    "category": "commercial",
+    "alt": "Переговорная с большим столом",
+    "sources": [
+      {
+        "src": "assets/images/commercial/meeting-room-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/commercial/meeting-room-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/commercial/meeting-room-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/commercial/meeting-room-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "src": "assets/images/commercial/meeting-room-1800.webp",
+        "width": 1800,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/commercial/meeting-room.jpg",
+    "sha256": "9e48702d5ede2938d9214835f849ac78b7fb37ab2b2fd2fb472e70c71bec5585"
+  },
+  "gallery-interior": {
+    "category": "apartments",
+    "alt": "Светлый интерьер с открытой гостиной",
+    "sources": [
+      {
+        "src": "assets/images/apartments/gallery-interior-360.webp",
+        "width": 360,
+        "height": 241
+      },
+      {
+        "src": "assets/images/apartments/gallery-interior-640.webp",
+        "width": 640,
+        "height": 429
+      },
+      {
+        "src": "assets/images/apartments/gallery-interior-960.webp",
+        "width": 960,
+        "height": 644
+      },
+      {
+        "src": "assets/images/apartments/gallery-interior-1440.webp",
+        "width": 1440,
+        "height": 966
+      },
+      {
+        "src": "assets/images/apartments/gallery-interior-1800.webp",
+        "width": 1800,
+        "height": 1207
+      }
+    ],
+    "original": "assets/originals/apartments/gallery-interior.jpg",
+    "sha256": "c1d6818d39937b75212e5cecb7acc63ebe249e74b7bf13889adbecad112140be"
+  },
+  "night-windows": {
+    "category": "apartments",
+    "alt": "Светящиеся окна многоквартирного дома ночью",
+    "sources": [
+      {
+        "src": "assets/images/apartments/night-windows-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/apartments/night-windows-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/apartments/night-windows-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/apartments/night-windows-1200.webp",
+        "width": 1200,
+        "height": 800
+      }
+    ],
+    "original": "assets/originals/apartments/night-windows.jpg",
+    "sha256": "7a6285121ac09773cafde0fdb67d265e8faaf39691fb4aa85c5f68362cda5080"
+  },
+  "night-facade": {
+    "category": "newbuilds",
+    "alt": "Современный жилой фасад ночью",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/night-facade-360.webp",
+        "width": 360,
+        "height": 540
+      },
+      {
+        "src": "assets/images/newbuilds/night-facade-640.webp",
+        "width": 640,
+        "height": 960
+      },
+      {
+        "src": "assets/images/newbuilds/night-facade-960.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "src": "assets/images/newbuilds/night-facade-1440.webp",
+        "width": 1440,
+        "height": 2160
+      },
+      {
+        "src": "assets/images/newbuilds/night-facade-1800.webp",
+        "width": 1800,
+        "height": 2700
+      }
+    ],
+    "original": "assets/originals/newbuilds/night-facade.jpg",
+    "sha256": "e8224ad98a648ddfc6d2f65ee8254cb19d93149dd6c57b15f084b701ed10d344"
+  },
+  "lit-balconies": {
+    "category": "newbuilds",
+    "alt": "Жилой фасад с освещёнными балконами",
+    "sources": [
+      {
+        "src": "assets/images/newbuilds/lit-balconies-360.webp",
+        "width": 360,
+        "height": 540
+      },
+      {
+        "src": "assets/images/newbuilds/lit-balconies-640.webp",
+        "width": 640,
+        "height": 960
+      },
+      {
+        "src": "assets/images/newbuilds/lit-balconies-960.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "src": "assets/images/newbuilds/lit-balconies-1440.webp",
+        "width": 1440,
+        "height": 2160
+      },
+      {
+        "src": "assets/images/newbuilds/lit-balconies-1800.webp",
+        "width": 1800,
+        "height": 2700
+      }
+    ],
+    "original": "assets/originals/newbuilds/lit-balconies.jpg",
+    "sha256": "626e200af2b64aed69bd685095cdc6e2781ec049f68c8565cd01470d64afabea"
+  },
+  "covered-space": {
+    "category": "parking",
+    "alt": "Машиноместо в крытом паркинге",
+    "sources": [
+      {
+        "src": "assets/images/parking/covered-space-360.webp",
+        "width": 360,
+        "height": 540
+      },
+      {
+        "src": "assets/images/parking/covered-space-640.webp",
+        "width": 640,
+        "height": 960
+      },
+      {
+        "src": "assets/images/parking/covered-space-960.webp",
+        "width": 960,
+        "height": 1440
+      },
+      {
+        "src": "assets/images/parking/covered-space-1200.webp",
+        "width": 1200,
+        "height": 1800
+      }
+    ],
+    "original": "assets/originals/parking/covered-space.jpg",
+    "sha256": "75dfbf86ade38001b5d615840d9f87e780215079e821c167bc10d805da7903db"
+  },
+  "parking-level": {
+    "category": "parking",
+    "alt": "Ряд мест в подземном паркинге",
+    "sources": [
+      {
+        "src": "assets/images/parking/parking-level-360.webp",
+        "width": 360,
+        "height": 238
+      },
+      {
+        "src": "assets/images/parking/parking-level-640.webp",
+        "width": 640,
+        "height": 422
+      },
+      {
+        "src": "assets/images/parking/parking-level-960.webp",
+        "width": 960,
+        "height": 634
+      },
+      {
+        "src": "assets/images/parking/parking-level-1200.webp",
+        "width": 1200,
+        "height": 792
+      }
+    ],
+    "original": "assets/originals/parking/parking-level.jpg",
+    "sha256": "4bf30c086a5a5a556eaca9719d655d8282329d412772b9545c17733044172e96"
+  },
+  "garage-interior": {
+    "category": "parking",
+    "alt": "Автомобиль в крытом паркинге",
+    "sources": [
+      {
+        "src": "assets/images/parking/garage-interior-360.webp",
+        "width": 360,
+        "height": 240
+      },
+      {
+        "src": "assets/images/parking/garage-interior-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      {
+        "src": "assets/images/parking/garage-interior-960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/parking/garage-interior-1440.webp",
+        "width": 1440,
+        "height": 960
+      },
+      {
+        "src": "assets/images/parking/garage-interior-1800.webp",
+        "width": 1800,
+        "height": 1200
+      }
+    ],
+    "original": "assets/originals/parking/garage-interior.jpg",
+    "sha256": "9f81833ebf2095ce127d85b058583208914a867938d6d3324d5cd3cfb4788b7c"
+  }
+}

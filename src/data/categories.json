@@ -1,0 +1,131 @@
+[
+  {
+    "id": "apartments",
+    "name": "Квартиры",
+    "singular": "Квартира",
+    "description": "Планировки для разного ритма жизни: открытые гостиные, отдельные кухни и комнаты с большими окнами.",
+    "cover": "panoramic-living",
+    "images": [
+      "panoramic-living",
+      "duplex-living",
+      "open-plan",
+      "linear-kitchen",
+      "gallery-interior",
+      "warm-kitchen",
+      "facade-windows",
+      "night-windows",
+      "reading-corner",
+      "loft-living"
+    ]
+  },
+  {
+    "id": "houses",
+    "name": "Дома",
+    "singular": "Дом",
+    "description": "Городские и загородные дома, современные фасады, собственные дворы и сады.",
+    "cover": "stone-villa",
+    "images": [
+      "stone-villa",
+      "garden-drive",
+      "glass-villa",
+      "autumn-garden",
+      "private-yard",
+      "single-storey",
+      "porch-at-dusk",
+      "white-villa",
+      "gable-house",
+      "lawn-house",
+      "gable-garden",
+      "waterside-homes",
+      "wooden-porch",
+      "brick-bungalow",
+      "waterfront"
+    ]
+  },
+  {
+    "id": "lands",
+    "name": "Участки",
+    "singular": "Участок",
+    "description": "Земля под строительство. При подборе учитывают подъезд, коммуникации и назначение участка.",
+    "cover": "open-plot",
+    "images": [
+      "open-plot",
+      "neighborhood-aerial"
+    ]
+  },
+  {
+    "id": "newbuilds",
+    "name": "Новостройки",
+    "singular": "Новостройка",
+    "description": "Современные жилые корпуса, дворы и архитектурные решения новых кварталов.",
+    "cover": "green-courtyard",
+    "images": [
+      "green-courtyard",
+      "trees-and-glass",
+      "white-block",
+      "garden-residence",
+      "autumn-complex",
+      "glazed-block",
+      "tower-group",
+      "color-blocks",
+      "evening-block",
+      "brick-complex",
+      "open-court",
+      "night-facade",
+      "lit-balconies"
+    ]
+  },
+  {
+    "id": "commercial",
+    "name": "Коммерция",
+    "singular": "Коммерческая недвижимость",
+    "description": "Помещения для бизнеса. Сравните форматы и определите требования к расположению, входу и пространству.",
+    "cover": "meeting-room",
+    "images": [
+      "meeting-room",
+      "glass-facade",
+      "technical-space"
+    ]
+  },
+  {
+    "id": "rentals",
+    "name": "Аренда",
+    "singular": "Аренда",
+    "description": "Интерьеры для временного проживания. Продумайте требования к меблировке и расположению.",
+    "cover": "soft-living",
+    "images": [
+      "soft-living",
+      "loft-living",
+      "panoramic-living",
+      "open-plan",
+      "warm-kitchen",
+      "gallery-interior"
+    ]
+  },
+  {
+    "id": "rooms",
+    "name": "Комнаты",
+    "singular": "Комната",
+    "description": "Отдельные комнаты и варианты обустройства личного пространства.",
+    "cover": "attic-bedroom",
+    "images": [
+      "attic-bedroom",
+      "reading-corner",
+      "warm-lounge",
+      "soft-living"
+    ]
+  },
+  {
+    "id": "parking",
+    "name": "Гаражи и парковки",
+    "singular": "Гараж или парковка",
+    "description": "Открытые места, крытые паркинги и другие форматы хранения автомобиля.",
+    "cover": "covered-space",
+    "images": [
+      "covered-space",
+      "parking-aerial",
+      "parking-level",
+      "garage-interior"
+    ]
+  }
+]

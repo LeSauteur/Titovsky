@@ -13,7 +13,7 @@ npm run qa
 npm run dev
 ```
 
-Локальный сайт открывается по адресу `http://127.0.0.1:4178/Titovsky/`. `npm run build` создаёт `dist/`, который не хранится в Git. `npm run qa:static` собирает сайт и проверяет маршруты, SEO, медиа и данные. `npm run test:browser` запускает Chromium по собранному сайту на четырёх размерах окна и сохраняет скриншоты в `artifacts/screenshots/local/`.
+Локальный сайт открывается по адресу `http://127.0.0.1:4178/Titovsky/`. `npm run build` создаёт `dist/`, который не хранится в Git. `npm run qa:static` собирает сайт и проверяет маршруты, SEO, медиа и данные. `npm run test:browser` запускает Chromium по собранному сайту при ширине окна 320, 360, 390, 430, 768, 1280 и 1440 px и сохраняет скриншоты в `artifacts/screenshots/local/`.
 
 ## Данные и конфигурация
 

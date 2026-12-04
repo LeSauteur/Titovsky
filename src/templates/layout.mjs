@@ -40,7 +40,7 @@ export function renderPage(model, page) {
 <body>
   <a class="skip" href="#main">К содержанию</a>
   <header class="site-header"><div class="frame header-inner">
-    ${brand(model)}
+    <div class="masthead-signature">${brand(model)}<span class="division">Агентство недвижимости</span></div>
     <button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden><span>Меню</span><i aria-hidden="true"></i></button>
     <nav id="primary-nav" class="primary-nav" aria-label="Главное меню">${mainNavigation}</nav>
     ${link(model, routes.contacts, 'Найти офис', 'button button-outline header-action')}

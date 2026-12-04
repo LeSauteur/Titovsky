@@ -46,7 +46,7 @@ for (const asset of publicAssets) {
 const fontTarget = path.join(dist, 'assets/fonts');
 await fs.mkdir(fontTarget, { recursive: true });
 const fonts = {
-  'golos-text': ['cyrillic-wght-normal', 'latin-wght-normal']
+  roboto: ['cyrillic-standard-normal', 'latin-standard-normal']
 };
 for (const [family, variants] of Object.entries(fonts)) {
   const fontPackage = path.join(root, 'node_modules/@fontsource-variable', family);

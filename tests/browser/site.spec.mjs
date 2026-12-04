@@ -54,7 +54,7 @@ async function screenshot(page, info, name) {
 test('главная, фильтр, навигация и равноправные города', async ({ page }, info) => {
   const errors = captureFailures(page);
   await open(page);
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Найдите своё.*место на юге/);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Недвижимость на юге');
   const nav = page.getByRole('navigation', { name: 'Главное меню' });
   const button = page.getByRole('button', { name: 'Меню' });
   if (page.viewportSize().width <= 820) {
@@ -70,7 +70,19 @@ test('главная, фильтр, навигация и равноправны
     await expect(nav).toBeVisible();
     await expect(button).toBeHidden();
   }
-  await expect(page.locator('#cities .region-links a')).toHaveCount(model.regions.length);
+  const cities = page.locator('#cities .region-links a');
+  await expect(cities).toHaveCount(model.regions.length);
+  await page.evaluate(() => document.fonts.ready);
+  const cityGeometry = await cities.evaluateAll((links) => links.map((link) => {
+    const { left, right, top } = link.getBoundingClientRect();
+    const label = link.lastElementChild.getBoundingClientRect();
+    return { left, right, top, paddingAfterLabel: right - label.right };
+  }));
+  for (const [index, city] of cityGeometry.entries()) {
+    expect(city.paddingAfterLabel).toBeCloseTo(12, 0);
+    const previous = cityGeometry[index - 1];
+    if (previous?.top === city.top) expect(city.left - previous.right).toBeCloseTo(10, 0);
+  }
   await expect(page.locator('#categories .category-tile')).toHaveCount(8);
   const filter = page.getByLabel('Показать', { exact: true });
   const previews = model.categories.reduce((total, category, index) => total + Math.min(model.cards(category).length, index < 4 ? 2 : 1), 0);

@@ -88,16 +88,16 @@ function home(model) {
     description: 'Агентство недвижимости Домиан. Выберите город, познакомьтесь с категориями недвижимости и найдите адрес ближайшего офиса.',
     body: `<section class="frame hero"><div class="hero-copy">
       <p class="eyebrow">Агентство недвижимости</p>
-      <h1>Найдите своё<br class="wide-break"> место <em>на юге</em></h1>
+      <h1>Недвижимость <span>на юге</span></h1>
       <p class="lede">Квартиры, дома и участки. Помогаем с покупкой, продажей и арендой недвижимости.</p>
       <div class="hero-actions">${link(model, '#cities', 'Выбрать город', 'button button-primary')}${link(model, routes.catalog, 'Смотреть категории', 'text-link')}</div>
     </div>
     <figure class="hero-image">
       ${photo(model, image, { sizes: '(max-width: 760px) 100vw, (max-width: 1460px) 55vw, 760px', priority: true })}
-      <figcaption>Архитектурная иллюстрация</figcaption>
+      <figcaption>Иллюстрация жилой архитектуры</figcaption>
     </figure></section>
     <section class="network" id="cities"><div class="frame">
-      <div class="network-header"><div><p class="eyebrow">География Домиан</p><h2>${cityCount(regions.length)} на выбор</h2></div>
+      <div class="network-header"><h2>${cityCount(regions.length)} в сети</h2>
         ${link(model, routes.cities, 'Все города сети')}</div>
       ${regionLinks(model)}
     </div></section>

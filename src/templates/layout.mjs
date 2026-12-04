@@ -19,7 +19,7 @@ export function renderPage(model, page) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ec">
+  <meta name="theme-color" content="#F4F2ED">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${site.indexable && !notFound ? 'index,follow' : 'noindex,follow'}">
@@ -32,7 +32,7 @@ export function renderPage(model, page) {
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${absoluteImage}">
   <meta property="og:image:alt" content="${esc(model.media[image ?? site.media.hero].alt)}">
-  <link rel="icon" href="${model.href('assets/icon.png')}" type="image/png">
+  <link rel="icon" href="${model.href('assets/brand/favicon.svg')}" type="image/svg+xml">
   <link rel="stylesheet" href="${model.asset('assets/css/site.css')}">
   <script type="module" src="${model.asset('assets/js/site.js')}"></script>
   ${schema ? `<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>` : ''}

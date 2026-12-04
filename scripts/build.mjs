@@ -10,7 +10,7 @@ import { renderPage } from '../src/templates/layout.mjs';
 const root = await fs.realpath(fileURLToPath(new URL('../', import.meta.url)));
 const dist = path.join(root, 'dist');
 const model = createModel();
-const publicAssets = ['assets/css', 'assets/js', 'assets/images', 'assets/icon.png'];
+const publicAssets = ['assets/css', 'assets/js', 'assets/images', 'assets/brand'];
 const css = await fs.readFile(path.join(root, 'assets/css/site.css'));
 const js = await fs.readFile(path.join(root, 'assets/js/site.js'));
 const version = createHash('sha256').update(css).update(js).digest('hex').slice(0, 12);
@@ -46,8 +46,7 @@ for (const asset of publicAssets) {
 const fontTarget = path.join(dist, 'assets/fonts');
 await fs.mkdir(fontTarget, { recursive: true });
 const fonts = {
-  manrope: ['cyrillic-wght-normal', 'latin-wght-normal'],
-  'playfair-display': ['cyrillic-wght-normal', 'latin-wght-normal', 'cyrillic-wght-italic']
+  'golos-text': ['cyrillic-wght-normal', 'latin-wght-normal']
 };
 for (const [family, variants] of Object.entries(fonts)) {
   const fontPackage = path.join(root, 'node_modules/@fontsource-variable', family);

@@ -17,15 +17,15 @@ export function link(model, route, label, style = 'text-link') {
 }
 
 export function brand(model) {
-  return `<a class="brand" href="${model.href('')}" aria-label="Домиан · главная"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span>ДОМИАН</span></a>`;
+  return `<a class="brand" href="${model.href('')}" aria-label="Домиан · главная"><img class="brand-image" src="${model.href('assets/brand/domian-d.svg')}" width="34" height="36" alt=""><span>Домиан</span></a>`;
 }
 
 export function pin() {
   return '<span class="pin" aria-hidden="true"></span>';
 }
 
-export function sectionHeading(label, title, copy = '') {
-  return `<div class="section-heading"><div><p class="eyebrow">${esc(label)}</p><h2>${esc(title)}</h2></div>${copy ? `<p class="section-intro">${esc(copy)}</p>` : ''}</div>`;
+export function sectionHeading(title, copy = '') {
+  return `<div class="section-heading"><h2>${esc(title)}</h2>${copy ? `<p class="section-intro">${esc(copy)}</p>` : ''}</div>`;
 }
 
 export function crumbs(model, links) {
@@ -55,7 +55,7 @@ export function card(model, item) {
   const region = item.regionId && model.regions.find(({ id }) => id === item.regionId);
   const example = item.kind === 'demo';
   return `<article class="property-card" data-category="${category.id}" data-kind="${item.kind}" data-card="${esc(item.id)}">
-    <div class="property-photo">${photo(model, item.image, { crop: item.crop })}</div>
+    <div class="property-photo">${photo(model, item.image, { crop: item.crop, sizes: '(max-width: 760px) 128px, (max-width: 1030px) 31vw, 24vw' })}</div>
     <div class="property-body">
       <p class="property-meta">${esc(category.name)}${region ? ` · ${esc(region.name)}` : ''}</p>
       <h3>${esc(item.title)}</h3>
@@ -83,7 +83,7 @@ export function showcase(model, items, { filter = false, id = 'showcase-items' }
 
 export function categoryGrid(model, region) {
   return `<div class="category-grid">${model.categories.map((cat) => `<a class="category-tile" href="${model.href(model.routes.category(cat, region))}">
-    ${photo(model, cat.cover, { decorative: true, sizes: '(max-width: 640px) 45vw, (max-width: 960px) 45vw, 25vw' })}
+    ${photo(model, cat.cover, { decorative: true, sizes: '(max-width: 760px) 112px, 144px' })}
     <h3>${esc(cat.name)}</h3></a>`).join('')}</div>`;
 }
 
@@ -95,7 +95,7 @@ export function teamSection(model, region) {
   const people = region.team ?? [];
   if (!people.length) return '';
   return `<section class="frame section">
-    ${sectionHeading(region.name, 'Команда офиса')}
+    ${sectionHeading(`Команда · ${region.name}`)}
     <div class="property-grid">${people.map((person) => `<article class="person">
       ${person.image ? photo(model, person.image) : ''}<h3>${esc(person.name)}</h3><p>${esc(person.role)}</p>
     </article>`).join('')}</div></section>`;

@@ -73,6 +73,10 @@ test('every internal URL, anchor, font and responsive image resolves from the Pa
     }
     for (const [image] of html.matchAll(/<img [^>]+>/g)) {
       assert.match(image, / width="\d+" height="\d+" alt="/);
+      if (image.includes('class="brand-image"')) {
+        assert.ok(image.includes(`src="${base}assets/brand/domian-d.svg"`), file);
+        continue;
+      }
       assert.match(image, / srcset="[^"]+" sizes="[^"]+"/);
       assert.match(image, / loading="(?:eager|lazy)"/);
     }

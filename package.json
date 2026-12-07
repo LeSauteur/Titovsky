@@ -13,8 +13,8 @@
     "qa": "npm run qa:static && npm run test:browser"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "5.2.8",
-    "@fontsource-variable/playfair-display": "5.2.8"
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@fontsource/ibm-plex-serif": "5.3.1"
   },
   "devDependencies": {
     "@playwright/test": "1.62.1"

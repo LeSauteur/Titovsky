@@ -79,21 +79,27 @@ test('главная, фильтр, навигация и равноправны
     await expect(nav).toBeVisible();
     await expect(button).toBeHidden();
   }
-  const cities = page.locator('#cities .region-links a');
+  await assertLayout(page);
+  const directory = page.locator('#cities .office-rows');
+  const cities = directory.locator('a');
   await expect(cities).toHaveCount(model.regions.length);
-  await page.evaluate(() => document.fonts.ready);
-  const cityGeometry = await cities.evaluateAll((links) => links.map((link) => {
-    const { left, right, top } = link.getBoundingClientRect();
-    const label = link.lastElementChild.getBoundingClientRect();
-    return { left, right, top, bottom: link.getBoundingClientRect().bottom, paddingAfterLabel: right - label.right };
-  }));
-  for (const [index, city] of cityGeometry.entries()) {
-    expect(city.bottom - city.top).toBeGreaterThanOrEqual(44);
-    expect(city.paddingAfterLabel).toBeCloseTo(12, 0);
-    const previous = cityGeometry[index - 1];
-    if (previous) expect(city.top - previous.bottom).toBeCloseTo(10, 0);
+  const photoBox = await page.locator('.hero-image').boundingBox();
+  const directoryBox = await directory.boundingBox();
+  const cityRows = await cities.evaluateAll((links) => links.map((link) => Math.round(link.getBoundingClientRect().height)));
+  expect(cityRows.every((height) => height >= 44)).toBe(true);
+  if (page.viewportSize().width <= 760) {
+    expect(photoBox.y).toBeGreaterThan(directoryBox.y + directoryBox.height);
+    expect(photoBox.width / photoBox.height).toBeCloseTo(1.66, 1);
   }
+  await expect(page.locator('main [data-office]')).toHaveCount(0);
   await expect(page.locator('#categories .category-tile')).toHaveCount(8);
+  if (page.viewportSize().width <= 760) {
+    const tile = await page.locator('#categories .category-tile img').first().boundingBox();
+    const card = await page.locator('#showcase .property-photo').first().boundingBox();
+    expect(tile.width).toBeGreaterThanOrEqual(96);
+    expect(card.width).toBeGreaterThanOrEqual(96);
+    expect(card.width).toBeLessThanOrEqual(128);
+  }
   const filter = page.getByLabel('Показать', { exact: true });
   const previews = model.categories.reduce((total, category, index) => total + Math.min(model.cards(category).length, index < 4 ? 2 : 1), 0);
   await expect(page.locator('#showcase article:visible')).toHaveCount(previews);
@@ -151,5 +157,26 @@ test('переходы по категориям и офисам, фото и м
   await expect(page.locator('main .category-tile')).toHaveCount(8);
   await assertImages(page);
   await assertLayout(page);
+  if (page.viewportSize().width === 320) {
+    const heading = page.getByRole('heading', { level: 1 });
+    const lines = await heading.evaluate((element) => {
+      const range = document.createRange();
+      range.selectNodeContents(element);
+      return range.getClientRects().length;
+    });
+    expect(lines).toBe(1);
+  }
+  await screenshot(page, info, 'catalog');
+  await open(page, 'goroda/');
+  await expect(page.locator('main .city-card')).toHaveCount(model.regions.length);
+  await assertImages(page);
+  await assertLayout(page);
+  await screenshot(page, info, 'cities');
+  await open(page, 'goroda/kamensk-shakhtinsky/parking/');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Гаражи и парковки в Каменске-Шахтинском');
+  await expect(page.locator('#selection [data-kind="demo"]')).toHaveCount(20);
+  await assertImages(page);
+  await assertLayout(page);
+  await screenshot(page, info, 'category-long');
   expect(errors).toEqual([]);
 });

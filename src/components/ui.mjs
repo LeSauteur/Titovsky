@@ -55,7 +55,7 @@ export function card(model, item) {
   const region = item.regionId && model.regions.find(({ id }) => id === item.regionId);
   const example = item.kind === 'demo';
   return `<article class="property-card" data-category="${category.id}" data-kind="${item.kind}" data-card="${esc(item.id)}">
-    <div class="property-photo">${photo(model, item.image, { crop: item.crop })}</div>
+    <div class="property-photo">${photo(model, item.image, { crop: item.crop, sizes: '(max-width: 760px) 128px, (max-width: 1030px) 31vw, 24vw' })}</div>
     <div class="property-body">
       <p class="property-meta">${esc(category.name)}${region ? ` · ${esc(region.name)}` : ''}</p>
       <h3>${esc(item.title)}</h3>
@@ -83,7 +83,7 @@ export function showcase(model, items, { filter = false, id = 'showcase-items' }
 
 export function categoryGrid(model, region) {
   return `<div class="category-grid">${model.categories.map((cat) => `<a class="category-tile" href="${model.href(model.routes.category(cat, region))}">
-    ${photo(model, cat.cover, { decorative: true, sizes: '(max-width: 640px) 45vw, (max-width: 960px) 45vw, 25vw' })}
+    ${photo(model, cat.cover, { decorative: true, sizes: '(max-width: 760px) 112px, 144px' })}
     <h3>${esc(cat.name)}</h3></a>`).join('')}</div>`;
 }
 

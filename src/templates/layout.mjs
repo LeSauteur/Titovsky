@@ -19,7 +19,7 @@ export function renderPage(model, page) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F4F2ED">
+  <meta name="theme-color" content="#F2EFE8">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(description)}">
   <meta name="robots" content="${site.indexable && !notFound ? 'index,follow' : 'noindex,follow'}">

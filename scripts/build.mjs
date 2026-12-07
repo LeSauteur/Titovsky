@@ -46,13 +46,16 @@ for (const asset of publicAssets) {
 const fontTarget = path.join(dist, 'assets/fonts');
 await fs.mkdir(fontTarget, { recursive: true });
 const fonts = {
-  roboto: ['cyrillic-standard-normal', 'latin-standard-normal']
+  'ibm-plex-sans': [400, 500, 600],
+  'ibm-plex-serif': [500]
 };
-for (const [family, variants] of Object.entries(fonts)) {
-  const fontPackage = path.join(root, 'node_modules/@fontsource-variable', family);
-  for (const variant of variants) {
-    const file = `${family}-${variant}.woff2`;
-    await fs.copyFile(path.join(fontPackage, 'files', file), path.join(fontTarget, file));
+for (const [family, weights] of Object.entries(fonts)) {
+  const fontPackage = path.join(root, 'node_modules/@fontsource', family);
+  for (const subset of ['cyrillic', 'latin']) {
+    for (const weight of weights) {
+      const file = `${family}-${subset}-${weight}-normal.woff2`;
+      await fs.copyFile(path.join(fontPackage, 'files', file), path.join(fontTarget, file));
+    }
   }
   await fs.copyFile(path.join(fontPackage, 'LICENSE'), path.join(fontTarget, `${family}-LICENSE.txt`));
 }
